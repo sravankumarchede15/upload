@@ -20,7 +20,7 @@ function App() {
 
   return (
     <div>
-      <h2 style={{ padding: "20px" }}>Chat Style Image Upload</h2>
+      <h2 style={{ padding: "20px" }}>Now You can Uplaod the file here</h2>
       <ImageUpload onUpload={handleUpload} />
     </div>
   );
